@@ -26,9 +26,10 @@ npx playwright test tests/assessment.spec.ts --project=chromium --workers=1
 ## 4. Latest Execution Result
 
 - Total tests: 6
-- Passed: 1
-- Failed: 5
-
+- Passed: 4
+- Failed: 2
+- Browser: Chromium
+- Workers: 1
 ## 5. Execution Observations
 
 During the latest automation execution, the homepage navigation, room images, room prices, and booking form elements were not consistently detected by Playwright.
