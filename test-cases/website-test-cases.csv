@@ -1,0 +1,37 @@
+
+Test Case ID,Category,Test Scenario,Test Steps,Expected Result,Priority,Automate,Status
+WEB-001,UI,Verify homepage loads,Open the website,Homepage displays correctly,High,Yes,Not Run
+WEB-002,UI,Verify room images,Open homepage,Room images display correctly,Medium,Yes,Not Run
+WEB-003,UI,Verify room prices,Check room listings,Prices are displayed clearly,High,Yes,Not Run
+WEB-004,UI,Verify navigation links,Click available navigation links,Correct pages open,Medium,Yes,Not Run
+WEB-005,UI,Verify booking form layout,Open room booking form,All fields and controls are visible,Medium,No,Not Run
+WEB-006,UX,Verify booking flow clarity,Start a booking,Booking steps are understandable,Medium,No,Not Run
+WEB-007,UX,Verify validation messages,Submit incomplete booking details,Clear validation messages appear,High,Yes,Not Run
+WEB-008,UX,Verify date selection usability,Select check-in and checkout dates,Selected dates are clearly indicated,Medium,Yes,Not Run
+WEB-009,UX,Verify room information readability,Open room details,Room information is easy to understand,Low,No,Not Run
+WEB-010,UX,Verify booking confirmation clarity,Complete a booking,Confirmation details are understandable,High,No,Not Run
+WEB-011,Functional,Verify room listing,Open homepage,Available rooms are displayed,High,Yes,Not Run
+WEB-012,Functional,Verify Single room details,Open Single room,Correct details are displayed,High,No,Not Run
+WEB-013,Functional,Verify Double room details,Open Double room,Correct details are displayed,Medium,No,Not Run
+WEB-014,Functional,Verify Suite room details,Open Suite room,Correct details are displayed,Medium,No,Not Run
+WEB-015,Functional,Verify room accessibility,Open accessible room,Accessibility information is displayed,Medium,No,Not Run
+WEB-016,Functional,Verify booking with valid details,Enter valid guest and date details,Booking is successfully confirmed,High,No,Not Run
+WEB-017,Functional,Verify booking confirmation dates,Complete a booking,Confirmation displays selected dates,High,No,Not Run
+WEB-018,Functional,Verify price summary,Select a room and dates,Room price and fees are calculated and displayed,High,No,Not Run
+WEB-019,Functional,Verify Admin login with valid credentials,Enter valid Admin credentials,Admin dashboard opens,High,No,Not Run
+WEB-020,Functional,Verify Admin room listing,Open Admin Rooms,Existing rooms are displayed,High,No,Not Run
+WEB-021,Functional,Verify Admin report calendar,Open Admin Report,Booking entries appear on calendar,Medium,No,Not Run
+WEB-022,Functional,Verify Admin messages,Open Admin Messages,Message entries are displayed,Medium,No,Not Run
+WEB-023,Negative/Edge,Submit booking with empty fields,Leave required fields empty and submit,Required field validation appears,High,No,Not Run
+WEB-024,Negative/Edge,Submit invalid email,Enter malformed email and submit,Email validation appears,High,No,Not Run
+WEB-025,Negative/Edge,Submit short phone number,Enter phone number below allowed length,Validation message appears,Medium,No,Not Run
+WEB-026,Negative/Edge,Select checkout before check-in,Choose an earlier checkout date,Invalid date range is prevented or rejected,High,No,Not Run
+WEB-027,Negative/Edge,Submit past booking dates,Select dates in the past,Past dates are prevented or rejected,Medium,No,Not Run
+WEB-028,Negative/Edge,Attempt Admin login with invalid credentials,Enter incorrect username and password,Access is denied with an error message,High,No,Not Run
+WEB-029,Negative/Edge,Create room with missing required data,Submit incomplete room details,Validation prevents invalid room creation,High,No,Not Run
+WEB-030,Integration,Verify Admin room creation persistence,Create a room and refresh Admin Rooms,Created room remains visible,High,No,Not Run
+WEB-031,Integration,Verify Admin room appears on public website,Create a room and inspect public listings,Created room appears on public website,High,No,Not Run
+WEB-032,Integration,Verify booking appears in Admin messages,Complete a booking and inspect Admin Messages,Booking notification is displayed,High,No,Not Run
+WEB-033,Non-functional,Verify homepage response time,Open homepage and observe loading,Page loads within acceptable time,Medium,No,Not Run
+WEB-034,Non-functional,Verify website on browser refresh,Refresh homepage,Page reloads without unexpected errors,Medium,No,Not Run
+WEB-035,Non-functional,Verify website responsive layout,Open website at different screen sizes,Content remains usable without layout issues,Medium,No,Not Run
